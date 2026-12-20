@@ -17,6 +17,7 @@ These case studies were written as coursework for the Master of Information Tech
 |---|---|
 | [`case-studies/task-1-cobit-mapping.md`](case-studies/task-1-cobit-mapping.md) | Three operational problems mapped to COBIT 2019 objectives, with expected outcomes |
 | [`case-studies/task-2-regional-it-governance-plan.md`](case-studies/task-2-regional-it-governance-plan.md) | One-week governance action plan for a regional government, from diagnosis to executive proposal |
+| [`case-studies/task-3-decision-memo-archetype.md`](case-studies/task-3-decision-memo-archetype.md) | Decision memo on archetype and decision rights, with stakeholder objection handling |
 | [`docs/original/`](docs/original/) | Original submitted document (Indonesian) |
 
 ## Skills Demonstrated
